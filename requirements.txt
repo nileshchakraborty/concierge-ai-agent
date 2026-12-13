@@ -1,12 +1,12 @@
 beautifulsoup4==4.15.0
 certifi==2025.11.12
 charset-normalizer==3.5.3
-idna==3.20
+idna==3.21
 soupsieve==2.10
 typing_extensions==4.16.0
 urllib3==2.8.0
-fastapi==0.165.0
-uvicorn==0.55.0
+fastapi==0.166.0
+uvicorn==0.56.0
 pydantic==2.14.4
 python-dotenv==1.2.4
 httpx==0.29.0
@@ -14,8 +14,8 @@ aiosmtplib>=1.1.7
 soupsieve==2.10
 typing_extensions==4.16.0
 urllib3==2.8.0
-fastapi==0.165.0
-uvicorn==0.55.0
+fastapi==0.166.0
+uvicorn==0.56.0
 pydantic==2.14.4
 python-dotenv==1.2.4
 tenacity==8.5.0
